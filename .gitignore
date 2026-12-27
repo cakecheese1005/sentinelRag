@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Local data: database and vector store
+data/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Eval results
+evals/results/
